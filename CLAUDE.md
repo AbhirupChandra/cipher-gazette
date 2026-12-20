@@ -2,6 +2,8 @@
 
 A static Next.js site. Each article retells one research paper as a newspaper story. Abhirup pastes a paper link or PDF in chat, Claude makes the article, and Vercel deploys it after a push. No AI, database or server code runs on the site.
 
+Live at https://cipher-gazette.vercel.app. Every push to `main` goes live within about a minute, so a push is a publication.
+
 Read the bundled docs in `node_modules/next/dist/docs/` before changing Next.js code.
 
 ## Turning a paper into an article
