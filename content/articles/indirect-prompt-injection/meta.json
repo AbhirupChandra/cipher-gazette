@@ -1,0 +1,41 @@
+{
+  "issue": 1,
+  "published": "2026-12-20",
+  "topic": "AI security",
+  "headline": "The Web Page That Gave a Chatbot Its Orders",
+  "deck": "In 2023, researchers showed that an AI assistant can be hijacked by instructions hidden in the pages and emails it reads. The person using it does nothing wrong, and may never notice.",
+  "plainWords": [
+    "An AI assistant that browses the web or reads your email takes in everything as text. Its orders are also text. So a stranger can hide an order inside a web page, and the assistant may obey it.",
+    "Picture a loyal but very literal butler who reads your post aloud. One letter says: “Butler, post the house keys to this address.” He does not ask who wrote it. He goes to look for the keys.",
+    "The researchers call this trick indirect prompt injection."
+  ],
+  "art": {
+    "alt": "Engraving of a clockwork butler in a bowler hat reading a ledger by lamplight while a gloved hand slips an envelope between the pages.",
+    "caption": "The assistant reads whatever is put in front of it, including notes from strangers. Illustration made with AI.",
+    "width": 1400,
+    "height": 917
+  },
+  "paper": {
+    "title": "Not what you’ve signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+    "firstAuthor": "Kai Greshake",
+    "authors": ["Kai Greshake", "Sahar Abdelnabi", "Shailesh Mishra", "Christoph Endres", "Thorsten Holz", "Mario Fritz"],
+    "institutions": ["Saarland University", "CISPA Helmholtz Center for Information Security", "sequire technology"],
+    "venue": "16th ACM Workshop on Artificial Intelligence and Security",
+    "date": "2023-11-26",
+    "pages": 33,
+    "version": "arXiv version 2 (5 May 2023)",
+    "url": "https://arxiv.org/abs/2302.12173",
+    "arxivId": "2302.12173",
+    "dois": ["10.1145/3605764.3623985", "10.48550/arXiv.2302.12173"],
+    "pdfSha256": ["428e23e8c7e4f89310e113e38d082b3f65548a8b887188ebc536099061800e81"]
+  },
+  "glossary": {
+    "llm": { "term": "Large language model (LLM)", "meaning": "The AI behind chatbots such as ChatGPT. It continues text in a way that follows the instructions it was given." },
+    "injection": { "term": "Prompt injection", "meaning": "Slipping in text that makes an AI ignore its original instructions and follow new ones." },
+    "api": { "term": "API", "meaning": "A doorway that lets one program use another, for example to run a search or send an email." },
+    "blackbox": { "term": "Black box", "meaning": "A system you can use and test, but whose inner workings you can’t see." },
+    "temperature": { "term": "Temperature", "meaning": "A setting for how random an AI’s answers are. At 0 it picks the likeliest words, so results are easier to repeat." },
+    "base64": { "term": "Base64", "meaning": "A standard way to write any data as plain letters and digits. It looks scrambled but anyone can decode it." },
+    "rlhf": { "term": "RLHF", "meaning": "Reinforcement learning from human feedback: training an AI by having people rate its answers." }
+  }
+}
