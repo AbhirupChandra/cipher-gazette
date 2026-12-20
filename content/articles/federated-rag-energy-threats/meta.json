@@ -1,0 +1,42 @@
+{
+  "issue": 2,
+  "published": "2026-12-20",
+  "topic": "Cybersecurity",
+  "headline": "Teaching an AI Guard Not to Cry Wolf",
+  "deck": "A system designed for energy networks lets a chatbot check past records before it raises an alarm. In a test on supercomputer logs, false alarms fell sharply.",
+  "plainWords": [
+    "Machines keep diaries, called logs. Among thousands of dull lines may be the one that shows a fault or a break-in. An AI can read them all, but it tends to panic at anything odd.",
+    "Picture a new night guard who rings the bell at every creak. Now let the guard phone thirty old hands, each with a private notebook, and ask: “Have you heard this noise before?” They read out their closest entries, but the notebooks stay at home. The bell rings far less often.",
+    "That is the idea behind a system called FeRAG."
+  ],
+  "art": {
+    "alt": "Engraving of a clockwork night guard in a peaked cap, speaking into an old telephone beside an open ledger, one hand stopped just short of an alarm bell rope. Electricity pylons stand outside the window.",
+    "caption": "Before ringing the bell, the guard asks whether anyone has heard that noise before. Illustration made with AI.",
+    "width": 1060,
+    "height": 738
+  },
+  "paper": {
+    "title": "Federated Retrieval-Augmented Generation-Based LLM for Enhanced Cyber Threat Detection in the Internet-of-Energy",
+    "firstAuthor": "Tianxing Fu",
+    "authors": ["Tianxing Fu", "Jia Hu", "Geyong Min", "Sunder Ali Khowaja", "Keshav Singh", "Kapal Dev"],
+    "institutions": ["University of Exeter", "Dublin City University", "National Sun Yat-sen University", "Munster Technological University"],
+    "venue": "IEEE Network",
+    "date": "2025-10-28",
+    "pages": 7,
+    "version": "Print edition, vol. 40, no. 1 (January/February 2026)",
+    "url": "https://doi.org/10.1109/MNET.2025.3619162",
+    "arxivId": null,
+    "dois": ["10.1109/MNET.2025.3619162"],
+    "pdfSha256": ["a5a2306bace7256a0d909e8ed42275858efd123343a23fcac1a6015e6fe0d445"]
+  },
+  "glossary": {
+    "ioe": { "term": "Internet of Energy", "meaning": "Power equipment, renewable sources and home devices joined in one network, so energy can be managed by software." },
+    "llm": { "term": "Large language model (LLM)", "meaning": "The AI behind chatbots such as ChatGPT. It has learned patterns from huge amounts of text." },
+    "rag": { "term": "Retrieval-augmented generation (RAG)", "meaning": "Letting an AI look up relevant documents first, then answer with them in view." },
+    "federated": { "term": "Federated", "meaning": "Spread across many owners who cooperate without pooling their raw data." },
+    "embedding": { "term": "Embedding", "meaning": "A list of numbers that stands for a piece of text. Texts with similar meanings get similar numbers." },
+    "rrf": { "term": "Reciprocal rank fusion", "meaning": "A simple way to merge several ranked lists: the higher an item sits in each list, the more points it earns." },
+    "precision": { "term": "Precision", "meaning": "Of all the alarms raised, the share that were real." },
+    "recall": { "term": "Recall", "meaning": "Of all the real problems, the share that were caught." }
+  }
+}
