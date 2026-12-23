@@ -15,7 +15,7 @@ Read the bundled docs in `node_modules/next/dist/docs/` before changing Next.js 
    - `article.tsx`: the story, 700 to 1,100 words
    - `figures.tsx`: one to three diagrams
    - `claims.md`: each claim with its page number, plus anything that did not come from the paper
-4. **Illustrate:** `npm run illustrate -- <slug> "<scene>"`, then look at the picture and put its size in `meta.json`. It uses Nano Banana through `agy` and the Google account signed in there. If it fails, give Abhirup the prompt to run in the Gemini app.
+4. **Illustrate:** every article gets a different picture, related to its own topic. Look at the pictures in `public/art/` first, then choose a new subject, setting and framing; only the engraving style stays the same. Run `npm run illustrate -- <slug> "<scene>"`, compare the result with the earlier pictures at thumbnail size, and redo it if they could be confused. Put its size in `meta.json`. A replacement picture is saved under a new name: put that in `art.file` and delete the old picture. It uses Nano Banana through `agy` and the Google account signed in there. If it fails, give Abhirup the prompt to run in the Gemini app.
 5. **Reread the story against the paper.** Look for wording that claims more than the paper does.
 6. **Print:** `npm run pdf -- <slug>`. The limit is 2 pages, or 4 for papers over 40 pages. Look at every page.
 7. **Verify:** `npm run build && npm test`, then look at the page at desktop and phone width.

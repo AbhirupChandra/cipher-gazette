@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Masthead } from "@/components/Masthead";
-import { getArticles } from "@/lib/articles";
+import { artFile, getArticles } from "@/lib/articles";
 import { formatDate, SUGGEST_URL } from "@/lib/site";
 
 export default function FrontPage() {
@@ -21,7 +21,7 @@ export default function FrontPage() {
           </div>
           <figure className="lead-art">
             <Link href={href} tabIndex={-1} aria-hidden="true">
-              <Image src={`/art/${lead.slug}.jpg`} alt="" width={lead.art.width} height={lead.art.height} sizes="(max-width: 900px) 100vw, 760px" preload />
+              <Image src={`/art/${artFile(lead)}`} alt="" width={lead.art.width} height={lead.art.height} sizes="(max-width: 900px) 100vw, 760px" preload />
             </Link>
             <figcaption>{lead.art.caption}</figcaption>
           </figure>

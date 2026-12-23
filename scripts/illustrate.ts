@@ -32,11 +32,13 @@ const dir = join(homedir(), ".gemini/antigravity-cli/brain", id);
 const image = existsSync(dir) && readdirSync(dir).find((f) => /\.(jpe?g|png|webp)$/i.test(f));
 if (!image) throw new Error(`No image was made. agy said: ${response || "(nothing)"}`);
 
-const target = join("public/art", `${slug}.jpg`);
+// A replacement gets a new name, because resized copies are cached by address.
+let target = join("public/art", `${slug}.jpg`);
+for (let n = 2; existsSync(target); n++) target = join("public/art", `${slug}-${n}.jpg`);
 // Pure ink on the site's own paper colour, so the picture has no visible edges on the page.
 execFileSync("magick", [
   join(dir, image), "-colorspace", "Gray", "-level", "5%,80%", "-fuzz", "4%", "-trim", "+repage",
   "-resize", "1400x", "-colorspace", "sRGB", "+level-colors", "#2b241c,#f4ebd9", "-strip", "-quality", "82", target,
 ]);
 const size = execFileSync("magick", ["identify", "-format", "%w x %h", target], { encoding: "utf8" });
-console.log(`Saved ${target} (${size}). Put the size in meta.json.`);
+console.log(`Saved ${target} (${size}). Put the size in meta.json, and the file name in art.file if it is a replacement.`);

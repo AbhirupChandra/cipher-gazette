@@ -1,6 +1,6 @@
 /** Runs before every build, on Vercel too. Any problem stops the build. */
 import { existsSync, readFileSync } from "node:fs";
-import { getArticles, pageLimit } from "../lib/articles";
+import { artFile, getArticles, pageLimit } from "../lib/articles";
 import { findMatches } from "../lib/identity";
 import { contentStamp, countPages, pdfPath, stampPath } from "../lib/pdf";
 
@@ -13,7 +13,7 @@ articles.forEach((a, i) => {
   for (const m of similar) console.warn(`! ${a.slug}: looks close to ${m.slug} (${m.reason})`);
 
   if (articles.some((b, j) => j > i && b.issue === a.issue)) problems.push(`${a.slug}: issue number ${a.issue} is used twice`);
-  if (!existsSync(`public/art/${a.slug}.jpg`)) problems.push(`${a.slug}: no illustration in public/art`);
+  if (!existsSync(`public/art/${artFile(a)}`)) problems.push(`${a.slug}: no illustration in public/art`);
   if (!existsSync(`content/articles/${a.slug}/claims.md`)) problems.push(`${a.slug}: no fact-check file (claims.md)`);
 
   if (!existsSync(pdfPath(a.slug))) {

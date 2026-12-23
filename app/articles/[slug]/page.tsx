@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Masthead } from "@/components/Masthead";
-import { getArticle, getArticles } from "@/lib/articles";
+import { artFile, getArticle, getArticles } from "@/lib/articles";
 import { formatDate, SITE } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const a = getArticle(slug);
   if (!a) return {};
-  const image = { url: `/art/${slug}.jpg`, width: a.art.width, height: a.art.height, alt: a.art.alt };
+  const image = { url: `/art/${artFile(a)}`, width: a.art.width, height: a.art.height, alt: a.art.alt };
   return {
     title: a.headline,
     description: a.deck,
@@ -46,7 +46,7 @@ export default async function ArticlePage({ params }: Props) {
         </header>
 
         <figure className="hero">
-          <Image src={`/art/${slug}.jpg`} alt={a.art.alt} width={a.art.width} height={a.art.height} sizes="(max-width: 1100px) 100vw, 1060px" preload />
+          <Image src={`/art/${artFile(a)}`} alt={a.art.alt} width={a.art.width} height={a.art.height} sizes="(max-width: 1100px) 100vw, 1060px" preload />
           <figcaption>{a.art.caption}</figcaption>
         </figure>
 

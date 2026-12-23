@@ -12,7 +12,8 @@ export type ArticleMeta = {
   deck: string;
   /** "In plain words": short paragraphs for someone new to the subject. */
   plainWords: string[];
-  art: { alt: string; caption: string; width: number; height: number };
+  /** `file` is only needed for a replacement picture; see artFile. */
+  art: { file?: string; alt: string; caption: string; width: number; height: number };
   paper: PaperIdentity & {
     authors: string[];
     institutions: string[];
@@ -37,6 +38,14 @@ export function getArticles(): ArticleMeta[] {
 
 export function getArticle(slug: string): ArticleMeta | undefined {
   return getArticles().find((a) => a.slug === slug);
+}
+
+/**
+ * The lead picture's file name in public/art. A replacement needs a new name:
+ * resized copies are cached by address, so readers could keep getting the old one.
+ */
+export function artFile(article: ArticleMeta): string {
+  return article.art.file ?? `${article.slug}.jpg`;
 }
 
 /** Two pages for most papers, four for really long ones. */

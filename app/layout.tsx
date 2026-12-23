@@ -12,7 +12,7 @@ const shareImage = {
   url: "/share.jpg",
   width: 1200,
   height: 630,
-  alt: "The Cipher Gazette masthead above two engravings of clockwork figures at their desks.",
+  alt: "The Cipher Gazette masthead above two engravings: a clockwork butler reading at a desk, and a watchman beside a bell on a hilltop.",
 };
 
 export const metadata: Metadata = {

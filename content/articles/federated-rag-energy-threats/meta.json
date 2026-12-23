@@ -10,10 +10,11 @@
     "That is the idea behind a system called FeRAG."
   ],
   "art": {
-    "alt": "Engraving of a clockwork night guard in a peaked cap, speaking into an old telephone beside an open ledger, one hand stopped just short of an alarm bell rope. Electricity pylons stand outside the window.",
-    "caption": "Before ringing the bell, the guard asks whether anyone has heard that noise before. Illustration made with AI.",
-    "width": 1060,
-    "height": 738
+    "file": "federated-rag-energy-threats-2.jpg",
+    "alt": "Engraving of a cloaked watchman on a hilltop at dusk, holding the rope of a large alarm bell without pulling it. Sheep graze nearby. Electricity pylons link the villages in the valley below.",
+    "caption": "Before ringing the bell, the guard asks whether anyone else has heard that noise before. Illustration made with AI.",
+    "width": 1400,
+    "height": 774
   },
   "paper": {
     "title": "Federated Retrieval-Augmented Generation-Based LLM for Enhanced Cyber Threat Detection in the Internet-of-Energy",
